@@ -1,0 +1,19 @@
+# nonprofit-media-multipart-multipart-nonprofit-python
+
+> Typed Python service that coordinates multipart uploads for nonprofit campaign media.
+
+## What this repository proves
+
+User outcome: A reusable typed boundary that plans, signs, and completes large media uploads by content purpose.
+Use case: nonprofit-media-upload
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.storage.multipart.create`
+
+Infrai capabilities used: storage.bucket.create, storage.bucket.get, storage.multipart.create, storage.multipart.presign_part, storage.multipart.complete
+Runnable entry points: see README.md
+Verification sources: `tests/test_media_upload_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
